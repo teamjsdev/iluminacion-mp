@@ -80,13 +80,7 @@
         .btn-primary:hover { background: #ffc85f; }
         .btn-outline { border: 1px solid rgba(255,255,255,.35); color: white; }
         .hero-visual { position: relative; min-height: 380px; display: grid; place-items: center; }
-        .column-art { position: relative; width: min(100%, 440px); height: 370px; }
-        .column-art .glow { position: absolute; inset: 12% 8% 4%; border-radius: 50%; background: radial-gradient(ellipse, rgba(242,181,68,.19), transparent 68%); }
-        .column-art .pole { position: absolute; left: 48%; top: 17%; width: 12px; height: 73%; transform: translateX(-50%); border-radius: 5px 5px 2px 2px; background: linear-gradient(90deg,#8b9aa5,#f4f7f8 38%,#788894 75%,#526371); box-shadow: 10px 0 22px rgba(0,0,0,.2); }
-        .column-art .base { position: absolute; left: 48%; bottom: 9%; width: 48px; height: 18px; transform: translateX(-50%); background: linear-gradient(#9caab4,#586b79); clip-path: polygon(15% 0,85% 0,100% 100%,0 100%); }
-        .column-art .arm { position: absolute; left: 48%; top: 17%; width: 150px; height: 9px; border-radius: 8px; background: linear-gradient(#e8eef1,#84939e); transform: translateX(-2%) rotate(-13deg); transform-origin: left center; }
-        .column-art .lamp { position: absolute; left: 80%; top: 1%; width: 62px; height: 17px; border-radius: 50% 50% 5px 5px; background: linear-gradient(#f7d78f,#f2b544); transform: rotate(-13deg); box-shadow: 0 9px 35px rgba(242,181,68,.5); }
-        .column-art .label { position: absolute; right: 0; bottom: 12%; padding: 12px 16px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; background: rgba(255,255,255,.08); color: #f5f7f8; backdrop-filter: blur(8px); font-size: .8rem; font-weight: 700; }
+        .hero-image { display: block; width: min(100%, 520px); max-height: 470px; height: auto; object-fit: contain; filter: drop-shadow(0 24px 35px rgba(0,0,0,.24)); }
         .trust-strip { position: relative; z-index: 2; background: white; box-shadow: 0 12px 35px rgba(15,31,46,.07); }
         .trust-grid { display: grid; grid-template-columns: repeat(4,1fr); }
         .trust-item { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 100px; padding: 20px 14px; border-right: 1px solid var(--line); }
@@ -155,7 +149,7 @@
             .nav-links .nav-cta { text-align: center; margin-top: 8px; }
             .hero-inner { grid-template-columns: 1fr; gap: 12px; padding-block: 65px 35px; }
             .hero-visual { min-height: 300px; }
-            .column-art { height: 300px; transform: scale(.85); }
+            .hero-image { width: min(100%, 500px); max-height: 390px; }
             .product-grid { grid-template-columns: 1fr 1fr; }
             .product-card.featured { grid-column: 1/-1; min-height: 270px; }
             .factory-grid { grid-template-columns: 1fr; gap: 35px; }
@@ -174,8 +168,8 @@
             .hero-copy { font-size: 1rem; }
             .hero-actions { align-items: stretch; flex-direction: column; }
             .hero-actions .btn { width: 100%; }
-            .hero-visual { min-height: 245px; }
-            .column-art { transform: scale(.7); transform-origin: top center; }
+            .hero-visual { min-height: 0; margin-top: 8px; }
+            .hero-image { width: 100%; max-height: 340px; }
             section { padding-block: 65px; }
             .trust-item { justify-content: flex-start; min-height: 88px; padding: 14px 8px; gap: 9px; }
             .trust-item i { font-size: 1.1rem; }
@@ -311,15 +305,8 @@
                         <a class="btn btn-outline" href="#productos">Conocer productos <i class="fa-solid fa-arrow-down"></i></a>
                     </div>
                 </div>
-                <div class="hero-visual" aria-hidden="true">
-                    <div class="column-art">
-                        <div class="glow"></div>
-                        <div class="pole"></div>
-                        <div class="base"></div>
-                        <div class="arm"></div>
-                        <div class="lamp"></div>
-                        <div class="label"><i class="fa-solid fa-location-dot"></i> Provisión en toda Argentina</div>
-                    </div>
+                <div class="hero-visual">
+                    <img class="hero-image" src="assets/img/luminarias.png" alt="Luminarias LED y columnas de alumbrado público de Iluminación MP" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </section>
