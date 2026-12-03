@@ -465,14 +465,15 @@ h2 {
 .product-card {
     position: relative;
 
-    min-height: 310px;
+    min-height: 350px;
     overflow: hidden;
 
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
 
-    padding: 29px;
+    /* Reserva espacio superior para el icono y evita superposiciones. */
+    padding: 120px 29px 29px;
 
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -498,11 +499,11 @@ h2 {
 
 .product-icon {
     position: absolute;
-    top: 27px;
-    right: 27px;
+    top: 24px;
+    right: 24px;
 
-    width: 76px;
-    height: 76px;
+    width: 68px;
+    height: 68px;
 
     display: grid;
     place-items: center;
@@ -892,7 +893,7 @@ footer a:hover {
 
     .product-card.featured {
         grid-column: 1 / -1;
-        min-height: 270px;
+        min-height: 350px;
     }
 
     .factory-grid {
@@ -1030,15 +1031,16 @@ footer a:hover {
     }
 
     .product-card {
-        min-height: 260px;
-        padding: 24px;
+        min-height: 320px;
+        padding: 115px 24px 24px;
     }
 
     .product-icon {
-        top: 22px;
-        right: 22px;
-        width: 65px;
-        height: 65px;
+        top: 20px;
+        right: 20px;
+        width: 62px;
+        height: 62px;
+        font-size: 1.6rem;
     }
 
     .catalog-panel {
