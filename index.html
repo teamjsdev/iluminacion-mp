@@ -1104,7 +1104,111 @@ footer a:hover {
     }
 }
 
-</style>
+
+/* =========================
+   GALERÍA DE FABRICACIÓN
+========================= */
+
+.factory-gallery {
+    background: #fff;
+}
+
+.factory-gallery .section-head {
+    margin-bottom: 34px;
+}
+
+.factory-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 230px;
+    gap: 16px;
+}
+
+.factory-gallery-card {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #dce3e8;
+    isolation: isolate;
+}
+
+.factory-gallery-card:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.factory-gallery-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.factory-gallery-card:hover img {
+    transform: scale(1.035);
+}
+
+.factory-gallery-card::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    z-index: 1;
+    background: linear-gradient(transparent, rgba(7, 18, 28, .82));
+    pointer-events: none;
+}
+
+.factory-gallery-caption {
+    position: absolute;
+    right: 20px;
+    bottom: 17px;
+    left: 20px;
+    z-index: 2;
+    margin: 0;
+    color: #fff;
+    font: 700 1rem 'Manrope', sans-serif;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, .25);
+}
+
+@media (max-width: 850px) {
+    .factory-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 220px;
+    }
+
+    .factory-gallery-card:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 580px) {
+    .factory-gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 165px;
+        gap: 10px;
+    }
+
+    .factory-gallery-card:first-child {
+        grid-column: span 2;
+    }
+
+    .factory-gallery-card {
+        border-radius: 12px;
+    }
+
+    .factory-gallery-caption {
+        right: 12px;
+        bottom: 11px;
+        left: 12px;
+        font-size: .82rem;
+        line-height: 1.25;
+    }
+}
+
+    </style>
 
     <script type="application/ld+json">
     {
@@ -1206,6 +1310,7 @@ footer a:hover {
             <nav class="nav-links" id="main-nav" aria-label="Navegación principal">
                 <a href="#productos">Productos</a>
                 <a href="#fabricantes">Somos fabricantes</a>
+                <a href="#nuestra-fabrica">Nuestra fábrica</a>
                 <a href="#clientes">A quiénes abastecemos</a>
                 <a href="#proyectos">Proyectos</a>
                 <a class="nav-cta" href="https://wa.me/5493516546292?text=Hola%2C%20me%20contacto%20desde%20la%20p%C3%A1gina%20web%20de%20Iluminaci%C3%B3n%20MP.%20Quisiera%20realizar%20una%20consulta%20sobre%20sus%20productos%20y%20servicios." target="_blank" rel="noopener">Contactar</a>
@@ -1287,6 +1392,49 @@ footer a:hover {
                     <div class="factory-point"><i class="fa-solid fa-certificate"></i><strong>Columnas homologadas</strong><span>Columnas metálicas homologadas para proyectos de alumbrado.</span></div>
                     <div class="factory-point"><i class="fa-solid fa-shield-halved"></i><strong>Calidad ISO 9001</strong><span>Gestión de calidad respaldada por ISO 9001.</span></div>
                     <div class="factory-point"><i class="fa-solid fa-location-dot"></i><strong>Estamos en Malagueño</strong><span>Empresa ubicada en Malagueño, provincia de Córdoba, Argentina.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="factory-gallery" id="nuestra-fabrica" aria-labelledby="factory-gallery-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Detrás de cada proyecto</span>
+                    <h2 id="factory-gallery-title">Nuestra fabricación, en imágenes</h2>
+                    <p>Conocé parte de nuestro trabajo, las estructuras que fabricamos y algunas de sus aplicaciones en espacios públicos.</p>
+                </div>
+
+                <div class="factory-gallery-grid">
+                    <figure class="factory-gallery-card">
+                        <img src="assets/img/fabrica/fabricacion-pintura.webp"
+                             alt="Columnas metálicas durante el proceso de pintura en la planta de fabricación"
+                             width="1500" height="844" loading="lazy" decoding="async">
+                        <figcaption class="factory-gallery-caption">Proceso de fabricación y pintura</figcaption>
+                    </figure>
+                    <figure class="factory-gallery-card">
+                        <img src="assets/img/fabrica/columnas-terminadas.webp"
+                             alt="Columnas metálicas terminadas, preparadas para su utilización"
+                             width="708" height="1115" loading="lazy" decoding="async">
+                        <figcaption class="factory-gallery-caption">Columnas terminadas</figcaption>
+                    </figure>
+                    <figure class="factory-gallery-card">
+                        <img src="assets/img/fabrica/columnas-metalicas.webp"
+                             alt="Tubos y estructuras metálicas para columnas de alumbrado"
+                             width="708" height="1105" loading="lazy" decoding="async">
+                        <figcaption class="factory-gallery-caption">Estructuras metálicas</figcaption>
+                    </figure>
+                    <figure class="factory-gallery-card">
+                        <img src="assets/img/fabrica/equipo-en-fabrica.webp"
+                             alt="Personal trabajando con estructuras metálicas dentro de la fábrica"
+                             width="708" height="415" loading="lazy" decoding="async">
+                        <figcaption class="factory-gallery-caption">Trabajo en planta</figcaption>
+                    </figure>
+                    <figure class="factory-gallery-card">
+                        <img src="assets/img/fabrica/columna-iluminacion-instalada.webp"
+                             alt="Columna de alumbrado público con tres luminarias LED instalada en exterior"
+                             width="658" height="1285" loading="lazy" decoding="async">
+                        <figcaption class="factory-gallery-caption">Iluminación en espacios públicos</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
