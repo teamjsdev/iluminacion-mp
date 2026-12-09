@@ -1285,29 +1285,44 @@ footer a:hover {
     aspect-ratio: 4 / 3;
 }
 
-.sports-lighting-video-placeholder {
-    min-height: 220px;
+.sports-lighting-video {
+    grid-column: 1 / -1;
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
     justify-content: center;
-    gap: 10px;
-    padding: 28px;
-    border: 1px dashed #aebbc5;
+    align-items: center;
+    padding: 24px;
     border-radius: var(--radius);
     background: #e8edf1;
+}
+
+.sports-lighting-video-frame {
+    width: min(100%, 360px);
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #101d2b;
+    box-shadow: 0 14px 36px rgba(15, 31, 46, .16);
+}
+
+.sports-lighting-video-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.sports-lighting-video-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
     color: var(--ink);
+    font-weight: 800;
+    text-decoration: none;
 }
 
-.sports-lighting-video-placeholder > i {
-    color: var(--accent-dark);
-    font-size: 2.25rem;
-}
-
-.sports-lighting-video-placeholder span {
-    max-width: 280px;
-    color: var(--muted);
-    font-size: .92rem;
+.sports-lighting-video-link:hover {
+    text-decoration: underline;
 }
 
 @media (max-width: 850px) {
@@ -1551,10 +1566,24 @@ footer a:hover {
                              width="800" height="600" loading="lazy" decoding="async">
                         <figcaption>Aplicación en predios deportivos</figcaption>
                     </figure>
-                    <div class="sports-lighting-video-placeholder">
-                        <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
-                        <strong>Videos de instalaciones y proyectos</strong>
-                        <span>Espacio preparado para incorporar los videos originales del cliente.</span>
+                    <!-- Pegá la URL completa del YouTube Short en el atributo data-youtube-url. -->
+                    <div class="sports-lighting-video">
+                        <div>
+                            <div class="sports-lighting-video-frame">
+                                <iframe
+                                    data-youtube-short
+                                    data-youtube-url="PEGAR_URL_DEL_SHORT_AQUI"
+                                    title="Video de iluminación deportiva de Iluminación MP"
+                                    loading="lazy"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                            <a class="sports-lighting-video-link" data-youtube-short-link href="#" target="_blank" rel="noopener" hidden>
+                                <i class="fa-brands fa-youtube" aria-hidden="true"></i> Ver Short en YouTube
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1728,6 +1757,25 @@ footer a:hover {
             menuButton.setAttribute('aria-expanded', 'false');
             menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
         }));
+
+        // Convierte una URL de YouTube Shorts o un enlace estándar en la URL de inserción.
+        document.querySelectorAll('[data-youtube-short]').forEach(player => {
+            const videoUrl = player.dataset.youtubeUrl.trim();
+            const videoIdMatch = videoUrl.match(
+                /(?:youtube\.com\/(?:shorts|watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})/
+            );
+
+            if (!videoIdMatch) {
+                player.closest('.sports-lighting-video').hidden = true;
+                return;
+            }
+
+            const videoId = videoIdMatch[1];
+            player.src = 'https://www.youtube-nocookie.com/embed/' + videoId;
+            const link = player.closest('.sports-lighting-video').querySelector('[data-youtube-short-link]');
+            link.href = 'https://www.youtube.com/shorts/' + videoId;
+            link.hidden = false;
+        });
     </script>
 </body>
 </html>
