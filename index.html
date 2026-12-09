@@ -1208,7 +1208,144 @@ footer a:hover {
     }
 }
 
-    </style>
+    /* =========================
+   ILUMINACIÓN DEPORTIVA
+========================= */
+
+.sports-lighting {
+    padding: 88px 0;
+    background: #f3f6f8;
+}
+
+.sports-lighting-intro {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: clamp(28px, 5vw, 64px);
+    margin-bottom: 30px;
+}
+
+.sports-lighting-copy h2 {
+    max-width: 620px;
+}
+
+.sports-lighting-copy p {
+    max-width: 580px;
+    color: var(--muted);
+}
+
+.sports-lighting-copy .btn {
+    margin-top: 14px;
+}
+
+.sports-lighting-main-image,
+.sports-lighting-media-item {
+    position: relative;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: #dce4ea;
+}
+
+.sports-lighting-main-image {
+    min-height: 330px;
+    aspect-ratio: 3 / 2;
+}
+
+.sports-lighting-main-image img,
+.sports-lighting-media-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: inherit;
+    object-fit: cover;
+}
+
+.sports-lighting-main-image figcaption,
+.sports-lighting-media-item figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 34px 18px 16px;
+    color: white;
+    font-weight: 800;
+    background: linear-gradient(transparent, rgba(8, 20, 30, .78));
+}
+
+.sports-lighting-media {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.sports-lighting-media-item {
+    min-height: 220px;
+    aspect-ratio: 4 / 3;
+}
+
+.sports-lighting-video-placeholder {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    padding: 28px;
+    border: 1px dashed #aebbc5;
+    border-radius: var(--radius);
+    background: #e8edf1;
+    color: var(--ink);
+}
+
+.sports-lighting-video-placeholder > i {
+    color: var(--accent-dark);
+    font-size: 2.25rem;
+}
+
+.sports-lighting-video-placeholder span {
+    max-width: 280px;
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+@media (max-width: 850px) {
+    .sports-lighting-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .sports-lighting-main-image {
+        min-height: 260px;
+    }
+
+    .sports-lighting-media {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 580px) {
+    .sports-lighting {
+        padding: 62px 0;
+    }
+
+    .sports-lighting-media {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .sports-lighting-media-item,
+    .sports-lighting-video-placeholder {
+        min-height: 165px;
+    }
+
+    .sports-lighting-video-placeholder {
+        grid-column: span 2;
+        padding: 22px;
+    }
+}
+
+</style>
 
     <script type="application/ld+json">
     {
@@ -1366,11 +1503,59 @@ footer a:hover {
                         <p>Luminarias LED y soluciones de alumbrado para calles, avenidas, espacios públicos y desarrollos privados. <a class="text-link" href="#catalogo">Consultar el catálogo de luminarias LED <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                     </article>
                     <article class="product-card">
+                        <div class="product-icon"><i class="fa-solid fa-futbol"></i></div>
+                        <span class="product-tag">Iluminación deportiva</span>
+                        <h3>Columnas octogonales para canchas y predios</h3>
+                        <p>Columnas para iluminación de canchas de fútbol, tenis y espacios deportivos, preparadas para ocho reflectores. <a class="text-link" href="#iluminacion-deportiva">Conocer esta solución <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+                    </article>
+                    <article class="product-card">
                         <div class="product-icon"><i class="fa-solid fa-child-reaching"></i></div>
                         <span class="product-tag">Equipamiento urbano</span>
                         <h3>Juegos para plazas y equipamiento urbano</h3>
                         <p>Alternativas de equipamiento para plazas, parques y espacios recreativos de uso público. <a class="text-link" href="#catalogo2">Consultar por equipamiento urbano <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="sports-lighting" id="iluminacion-deportiva" aria-labelledby="sports-lighting-title">
+            <div class="container">
+                <div class="sports-lighting-intro">
+                    <div class="sports-lighting-copy">
+                        <span class="eyebrow">Iluminación deportiva</span>
+                        <h2 id="sports-lighting-title">Columnas octogonales para canchas y predios deportivos</h2>
+                        <p>Soluciones de iluminación para canchas de fútbol, tenis, clubes y predios deportivos. Columnas octogonales preparadas para la instalación de ocho reflectores.</p>
+                        <p>Una alternativa para proyectos que necesitan iluminar espacios deportivos y recreativos.</p>
+                        <a class="btn btn-primary" href="https://wa.me/5493516546292?text=Hola%2C%20me%20contacto%20desde%20la%20web%20de%20Iluminaci%C3%B3n%20MP.%20Quisiera%20consultar%20por%20columnas%20octogonales%20para%20iluminaci%C3%B3n%20deportiva." target="_blank" rel="noopener">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar por columnas deportivas
+                        </a>
+                    </div>
+                    <figure class="sports-lighting-main-image">
+                        <img src="assets/img/iluminacion-deportiva/columna-octogonal-cancha.svg"
+                             alt="Espacio reservado para fotografía de columna octogonal con ocho reflectores"
+                             width="1200" height="800" loading="lazy" decoding="async">
+                        <figcaption>Columnas octogonales para iluminación deportiva</figcaption>
+                    </figure>
+                </div>
+
+                <div class="sports-lighting-media" aria-label="Galería de iluminación deportiva">
+                    <figure class="sports-lighting-media-item">
+                        <img src="assets/img/iluminacion-deportiva/detalle-ocho-reflectores.svg"
+                             alt="Marcador temporal para incorporar la fotografía real del conjunto de reflectores"
+                             width="800" height="600" loading="lazy" decoding="async">
+                        <figcaption>Conjunto de reflectores</figcaption>
+                    </figure>
+                    <figure class="sports-lighting-media-item">
+                        <img src="assets/img/iluminacion-deportiva/columna-en-predio.svg"
+                             alt="Espacio reservado para fotografía de columna instalada en un predio deportivo"
+                             width="800" height="600" loading="lazy" decoding="async">
+                        <figcaption>Aplicación en predios deportivos</figcaption>
+                    </figure>
+                    <div class="sports-lighting-video-placeholder">
+                        <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
+                        <strong>Videos de instalaciones y proyectos</strong>
+                        <span>Espacio preparado para incorporar los videos originales del cliente.</span>
+                    </div>
                 </div>
             </div>
         </section>
