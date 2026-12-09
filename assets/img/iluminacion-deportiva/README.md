@@ -10,11 +10,18 @@ La sección de iluminación deportiva de `index.html` tiene espacios temporales 
 | `detalle-ocho-reflectores.svg` | Foto cercana del conjunto de ocho reflectores y su disposición. |
 | `columna-en-predio.svg` | Foto de una columna instalada en cancha, club o predio deportivo. |
 
-## Videos
+## Video de YouTube Shorts
 
-La sección incluye un espacio reservado para videos, pero no contiene todavía un archivo ni un reproductor ficticio. Cuando el cliente comparta los videos, elegir el formato de publicación:
-- Video MP4 optimizado y alojado en el sitio, si el tamaño y la duración lo permiten.
-- Video de YouTube/Vimeo insertado con iframe y carga diferida, si ya está publicado.
+La sección ya incluye un reproductor responsive vertical (9:16), preparado para insertar un YouTube Short con carga diferida y el dominio de privacidad mejorada de YouTube.
+
+Cuando el Short esté publicado:
+1. Copiar su URL completa, por ejemplo: `https://www.youtube.com/shorts/XXXXXXXXXXX`.
+2. Abrir `index.html` y buscar el atributo `data-youtube-url` dentro del bloque `sports-lighting-video`.
+3. Reemplazar únicamente `PEGAR_URL_DEL_SHORT_AQUI` por la URL copiada.
+
+El sitio extrae automáticamente el ID del video, genera el embed vertical y habilita un enlace para abrir el Short directamente en YouTube. No hace falta modificar el CSS ni construir manualmente una URL `/embed/`.
+
+Se aceptan enlaces de YouTube Shorts, enlaces estándar `watch?v=` y enlaces cortos `youtu.be`.
 
 ## Reemplazo y optimización
 
