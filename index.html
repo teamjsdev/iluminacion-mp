@@ -685,6 +685,90 @@ h2 {
 }
 
 /* =========================
+   INSTITUCIONES CLIENTES
+========================= */
+
+.client-references {
+    padding-block: 68px;
+    background: #f4f6f7;
+}
+
+.client-reference-groups {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 22px;
+}
+
+.client-reference-group {
+    padding: 27px;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: white;
+}
+
+.client-reference-group h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    font: 800 1.12rem 'Manrope', sans-serif;
+}
+
+.client-reference-group h3 i {
+    color: var(--accent-dark);
+}
+
+.client-reference-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.client-reference-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    color: #34485a;
+    font-size: .93rem;
+    font-weight: 600;
+}
+
+.client-reference-list li:last-child,
+.client-reference-list li:nth-last-child(2):nth-child(odd) {
+    border-bottom: 0;
+}
+
+.client-reference-group--cooperatives .client-reference-list {
+    grid-template-columns: 1fr;
+}
+
+@media (max-width: 760px) {
+    .client-reference-groups {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .client-references {
+        padding-block: 52px;
+    }
+
+    .client-reference-group {
+        padding: 22px 19px;
+    }
+
+    .client-reference-list {
+        grid-template-columns: 1fr;
+    }
+
+    .client-reference-list li:last-child {
+        border-bottom: 0;
+    }
+}
+
+/* =========================
    CATÁLOGO
 ========================= */
 
@@ -1733,6 +1817,45 @@ footer a:hover {
                 </div>
             </div>
         </section>     
+
+        <section class="client-references" id="instituciones" aria-labelledby="client-references-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Experiencia y confianza</span>
+                    <h2 id="client-references-title">Instituciones que confían en nuestro trabajo</h2>
+                    <p>Algunas de las instituciones y organizaciones con las que trabajamos en proyectos de infraestructura y provisión.</p>
+                </div>
+
+                <div class="client-reference-groups">
+                    <div class="client-reference-group" aria-labelledby="client-municipalities-title">
+                        <h3 id="client-municipalities-title"><i class="fa-solid fa-landmark" aria-hidden="true"></i> Municipios</h3>
+                        <ul class="client-reference-list">
+                            <li>Municipalidad de El Fortín</li>
+                            <li>Municipalidad de Alicia</li>
+                            <li>Municipalidad de Las Varillas</li>
+                            <li>Municipalidad de Calchín</li>
+                            <li>Municipalidad de Sacanta</li>
+                            <li>Municipalidad de Río Segundo</li>
+                            <li>Municipalidad de Villa Allende</li>
+                            <li>Municipalidad de Villa Dolores</li>
+                            <li>Municipalidad de Villa Carlos Paz</li>
+                            <li>Municipalidad de Los Cerrillos</li>
+                            <li>Municipalidad de San José</li>
+                            <li>Municipalidad de Embalse</li>
+                            <li>Municipalidad de Sarmiento</li>
+                        </ul>
+                    </div>
+
+                    <div class="client-reference-group client-reference-group--cooperatives" aria-labelledby="client-cooperatives-title">
+                        <h3 id="client-cooperatives-title"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Cooperativas eléctricas</h3>
+                        <ul class="client-reference-list">
+                            <li>Cooperativa Eléctrica CEMDO</li>
+                            <li>Cooperativa Eléctrica Conectar</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
             <div class="container catalog-panel">
