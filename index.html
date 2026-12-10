@@ -1766,7 +1766,7 @@ footer a:hover {
         document.querySelectorAll('[data-youtube-short]').forEach(player => {
             const videoUrl = player.dataset.youtubeUrl.trim();
             const videoIdMatch = videoUrl.match(
-                /(?:youtube\.com\/(?:shorts|watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})/
+                /(?:youtube\\.com\\/(?:shorts\\/|watch\\?v=|embed\\/)|youtu\.be\/)([\w-]{11})/
             );
 
             if (!videoIdMatch) {
