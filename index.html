@@ -61,6 +61,7 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
+    overflow-x: clip;
 }
 
 body {
@@ -69,6 +70,8 @@ body {
     background: var(--paper);
     font-family: 'DM Sans', sans-serif;
     line-height: 1.65;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 a {
@@ -1080,7 +1083,8 @@ footer a:hover {
     }
 
     .container {
-        width: min(100% - 32px, var(--container-width));
+        width: min(calc(100% - 32px), var(--container-width));
+        min-width: 0;
     }
 
     .topline-inner {
@@ -1224,8 +1228,9 @@ footer a:hover {
     .whatsapp {
         width: 54px;
         height: 54px;
-        right: 16px;
-        bottom: 16px;
+        right: max(16px, env(safe-area-inset-right));
+        bottom: max(16px, env(safe-area-inset-bottom));
+        max-width: calc(100vw - 32px);
     }
 }
 
