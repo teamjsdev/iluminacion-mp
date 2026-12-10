@@ -1774,7 +1774,7 @@ footer a:hover {
 
             try {
                 const parsedUrl = new URL(videoUrl);
-                const host = parsedUrl.hostname.toLowerCase().replace(/^www\\./, '');
+                const host = parsedUrl.hostname.toLowerCase().replace(/^www\./, '');
 
                 if (host === 'youtu.be') {
                     videoId = parsedUrl.pathname.split('/').filter(Boolean)[0] || null;
@@ -1783,14 +1783,14 @@ footer a:hover {
                     host === 'm.youtube.com' ||
                     host === 'youtube-nocookie.com'
                 ) {
-                    const pathMatch = parsedUrl.pathname.match(/^\\/(?:shorts|embed|live)\\/([\\w-]{11})/);
+                    const pathMatch = parsedUrl.pathname.match(/^\/(?:shorts|embed|live)\/([\w-]{11})/);
                     videoId = pathMatch?.[1] || parsedUrl.searchParams.get('v');
                 }
             } catch (error) {
                 videoId = null;
             }
 
-            if (!videoId || !/^[\\w-]{11}$/.test(videoId)) {
+            if (!videoId || !/^[\w-]{11}$/.test(videoId)) {
                 player.closest('.sports-lighting-video').hidden = true;
                 return;
             }
