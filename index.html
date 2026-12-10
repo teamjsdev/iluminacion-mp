@@ -750,6 +750,67 @@ h2 {
 }
 
 /* =========================
+   EMPRESAS VINCULADAS
+========================= */
+
+.related-companies {
+    padding-block: 58px;
+    background: #fff;
+}
+
+.related-companies-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 30px 34px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #f7f8f9;
+}
+
+.related-companies-copy {
+    max-width: 720px;
+}
+
+.related-companies .eyebrow {
+    color: var(--accent-dark);
+}
+
+.related-companies h2 {
+    margin: 9px 0 8px;
+    font-size: clamp(1.55rem, 3vw, 2.15rem);
+}
+
+.related-companies p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.related-companies .btn {
+    flex-shrink: 0;
+    background: var(--ink);
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .related-companies {
+        padding-block: 42px;
+    }
+
+    .related-companies-panel {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+        padding: 25px 22px;
+    }
+
+    .related-companies .btn {
+        width: 100%;
+    }
+}
+
+/* =========================
    CONTACTO
 ========================= */
 
@@ -1464,12 +1525,12 @@ footer a:hover {
                 <i class="fa-solid fa-bars"></i>
             </button>
             <nav class="nav-links" id="main-nav" aria-label="Navegación principal">
+                <a href="pages/sobre-nosotros.html">Sobre nosotros</a>
                 <a href="#productos">Productos</a>
                 <a href="#fabricantes">Somos fabricantes</a>
                 <a href="#nuestra-fabrica">Nuestra fábrica</a>
                 <a href="#clientes">A quiénes abastecemos</a>
                 <a href="#proyectos">Proyectos</a>
-                <a href="pages/sobre-nosotros.html">Sobre nosotros</a>
                 <a class="nav-cta" href="https://wa.me/5493516546292?text=Hola%2C%20me%20contacto%20desde%20la%20p%C3%A1gina%20web%20de%20Iluminaci%C3%B3n%20MP.%20Quisiera%20realizar%20una%20consulta%20sobre%20sus%20productos%20y%20servicios." target="_blank" rel="noopener">Contactar</a>
             </nav>
         </div>
@@ -1725,6 +1786,19 @@ footer a:hover {
                     <iframe src="https://www.youtube.com/embed/99dzAKrCQa4" title="Proyecto de Iluminación MP" loading="lazy" allowfullscreen></iframe>
                 -->
                 
+            </div>
+        </section>
+
+        <section class="related-companies" aria-labelledby="related-companies-title">
+            <div class="container">
+                <div class="related-companies-panel">
+                    <div class="related-companies-copy">
+                        <span class="eyebrow">Nuestra actividad</span>
+                        <h2 id="related-companies-title">Conocé nuestras empresas</h2>
+                        <p>Iluminación MP está vinculada, a través de sus propietarios, con otras empresas que desarrollan actividades en distintos sectores. Te invitamos a conocer más sobre Mundo Juegos, Lindblad Solution e Iluminación MP.</p>
+                    </div>
+                    <a class="btn" href="pages/sobre-nosotros.html">Sobre nosotros <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
             </div>
         </section>
 
