@@ -1764,23 +1764,42 @@ footer a:hover {
             menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
         }));
 
-        // Convierte una URL de YouTube Shorts o un enlace estándar en la URL de inserción.
+        // Admite URLs de Shorts, videos estándar, embeds y enlaces cortos de YouTube.
         document.querySelectorAll('[data-youtube-short]').forEach(player => {
-            const videoUrl = player.dataset.youtubeUrl.trim();
-            const videoIdMatch = videoUrl.match(
-                /(?:youtube\\.com\\/(?:shorts\\/|watch\\?v=|embed\\/)|youtu\.be\/)([\w-]{11})/
-            );
+            const videoUrl = (player.dataset.youtubeUrl || '').trim();
+            const videoLink = player.closest('.sports-lighting-video')
+                ?.querySelector('[data-youtube-short-link]');
 
-            if (!videoIdMatch) {
+            let videoId = null;
+
+            try {
+                const parsedUrl = new URL(videoUrl);
+                const host = parsedUrl.hostname.toLowerCase().replace(/^www\\./, '');
+
+                if (host === 'youtu.be') {
+                    videoId = parsedUrl.pathname.split('/').filter(Boolean)[0] || null;
+                } else if (
+                    host === 'youtube.com' ||
+                    host === 'm.youtube.com' ||
+                    host === 'youtube-nocookie.com'
+                ) {
+                    const pathMatch = parsedUrl.pathname.match(/^\\/(?:shorts|embed|live)\\/([\\w-]{11})/);
+                    videoId = pathMatch?.[1] || parsedUrl.searchParams.get('v');
+                }
+            } catch (error) {
+                videoId = null;
+            }
+
+            if (!videoId || !/^[\\w-]{11}$/.test(videoId)) {
                 player.closest('.sports-lighting-video').hidden = true;
                 return;
             }
 
-            const videoId = videoIdMatch[1];
-            player.src = 'https://www.youtube-nocookie.com/embed/' + videoId;
-            const link = player.closest('.sports-lighting-video').querySelector('[data-youtube-short-link]');
-            link.href = 'https://www.youtube.com/shorts/' + videoId;
-            link.hidden = false;
+            player.src = 'https://www.youtube.com/embed/' + videoId + '?playsinline=1&rel=0';
+            if (videoLink) {
+                videoLink.href = 'https://www.youtube.com/shorts/' + videoId;
+                videoLink.hidden = false;
+            }
         });
     </script>
 </body>
