@@ -698,8 +698,20 @@ h2 {
 
 .client-reference-groups {
     display: grid;
-    grid-template-columns: 1.6fr 1fr;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(220px, .75fr);
     gap: 22px;
+}
+
+.client-reference-group {
+    min-width: 0;
+}
+
+.client-reference-group--private .client-reference-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.client-reference-group--cooperatives .client-reference-list {
+    grid-template-columns: 1fr;
 }
 
 .client-reference-group {
@@ -747,9 +759,27 @@ h2 {
     grid-template-columns: 1fr;
 }
 
+@media (max-width: 1050px) {
+    .client-reference-groups {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .client-reference-group--cooperatives {
+        grid-column: 1 / -1;
+    }
+
+    .client-reference-group--cooperatives .client-reference-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 760px) {
     .client-reference-groups {
         grid-template-columns: 1fr;
+    }
+
+    .client-reference-group--cooperatives {
+        grid-column: auto;
     }
 }
 
@@ -1874,6 +1904,51 @@ footer a:hover {
                             <li>Municipalidad de San José</li>
                             <li>Municipalidad de Embalse</li>
                             <li>Municipalidad de Sarmiento</li>
+                            <li>Municipalidad de Moreno – Buenos Aires</li>
+                            <li>Municipalidad de Concordia – Entre Ríos</li>
+                            <li>Municipalidad de Yerba Buena – Tucumán</li>
+                            <li>Municipalidad de la Ciudad de Córdoba</li>
+                            <li>Municipalidad de la Ciudad de Salta</li>
+                            <li>Municipalidad de Concarán – San Luis</li>
+                            <li>Municipalidad de San Salvador de Jujuy</li>
+                            <li>Municipalidad de la Ciudad de Formosa</li>
+                            <li>Municipalidad de Frías – Santiago del Estero</li>
+                            <li>Municipalidad de Cortaderas – San Luis</li>
+                            <li>Municipalidad de Recreo – Catamarca</li>
+                            <li>Municipalidad de Malargüe – Mendoza (Parque Huellas de Dinosaurios)</li>
+                            <li>Municipalidad de La Playosa – Córdoba</li>
+                            <li>Municipalidad de Quines – San Luis</li>
+                            <li>Municipalidad de General Güemes – Salta</li>
+                            <li>Municipalidad de Totoras – Santa Fe</li>
+                            <li>Municipalidad de Yrigoyen – Salta</li>
+                            <li>Municipalidad de La Cumbre – Córdoba</li>
+                            <li>Municipalidad de Santa Rosa de Conlara – San Luis</li>
+                        </ul>
+                    </div>
+
+                    <div class="client-reference-group client-reference-group--private" aria-labelledby="client-private-title">
+                        <h3 id="client-private-title"><i class="fa-solid fa-building" aria-hidden="true"></i> Clientes privados</h3>
+                        <ul class="client-reference-list">
+                            <li>Asociación Hebrea Argentina – Macabi Country Club (San Miguel, Buenos Aires)</li>
+                            <li>Club Atlético Banco Nación Argentina</li>
+                            <li>Club Atlético Belgrano de Córdoba</li>
+                            <li>Club Atlético Instituto Central Córdoba</li>
+                            <li>SDK Ingeniería S.R.L.</li>
+                            <li>IMBAL S.R.L.</li>
+                            <li>NIRO Construye S.A.</li>
+                            <li>DIPALU S.R.L.</li>
+                            <li>EDISUR S.A.</li>
+                            <li>CAMH S.A.</li>
+                            <li>Grupo Creixa</li>
+                            <li>IMD Desarrollos Urbanos</li>
+                            <li>Parador Cocodrilo – Pinamar</li>
+                            <li>Colegio Torreón de los Ríos – Córdoba</li>
+                            <li>Colegio Mark Twain – Córdoba</li>
+                            <li>Colegio María de Nazareth – Córdoba</li>
+                            <li>Colegio San Pedro Apóstol – Córdoba</li>
+                            <li>SUTIAGA – Sindicato</li>
+                            <li>Sindicato de la Carne</li>
+                            <li>Entre otros</li>
                         </ul>
                     </div>
 
