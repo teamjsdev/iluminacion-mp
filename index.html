@@ -1570,6 +1570,62 @@ footer a:hover {
     }
 }
 
+
+/* =========================
+   MODELOS DE COLUMNAS CON BRAZOS
+========================= */
+.column-armatures {
+    margin-top: 48px;
+    padding: 34px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
+}
+.column-armatures-head {
+    max-width: 720px;
+    margin: 0 auto 26px;
+    text-align: center;
+}
+.column-armatures-head .eyebrow { color: var(--accent-dark); }
+.column-armatures-head h3 {
+    margin: 10px 0;
+    font: 800 clamp(1.45rem, 3vw, 2rem)/1.2 'Manrope', sans-serif;
+    letter-spacing: -.035em;
+}
+.column-armatures-head p { margin: 0; color: var(--muted); }
+.column-armatures-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+.column-armature-card {
+    min-width: 0;
+    padding: 20px 18px 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #f8f9fa;
+    text-align: center;
+}
+.column-armature-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+.column-armature-card h4 {
+    margin: 12px 0 0;
+    color: var(--ink);
+    font: 800 1.05rem 'Manrope', sans-serif;
+}
+@media (max-width: 850px) {
+    .column-armatures-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+    .column-armatures { margin-top: 32px; padding: 22px 16px; }
+    .column-armatures-grid { grid-template-columns: 1fr; }
+    .column-armature-card img { height: 210px; }
+}
+
 </style>
 
     <script type="application/ld+json">
@@ -1740,6 +1796,28 @@ footer a:hover {
                         <h3>Juegos para plazas y equipamiento urbano</h3>
                         <p>Alternativas de equipamiento para plazas, parques y espacios recreativos de uso público. <a class="text-link" href="#catalogo2">Consultar por equipamiento urbano <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                     </article>
+                </div>
+
+                <div class="column-armatures" aria-labelledby="column-armatures-title">
+                    <div class="column-armatures-head">
+                        <span class="eyebrow">Modelos de columnas</span>
+                        <h3 id="column-armatures-title">Columnas con brazo simple, doble y triple</h3>
+                        <p>Distintas configuraciones de brazos para proyectos de alumbrado público. Consultanos para evaluar la alternativa adecuada para cada obra.</p>
+                    </div>
+                    <div class="column-armatures-grid">
+                        <article class="column-armature-card">
+                            <img src="assets/img/columnas/columna-brazo-simple.svg" alt="Ilustración de columna metálica de alumbrado con un brazo y una luminaria" width="480" height="520" loading="lazy" decoding="async">
+                            <h4>Columna de brazo simple</h4>
+                        </article>
+                        <article class="column-armature-card">
+                            <img src="assets/img/columnas/columna-brazo-doble.svg" alt="Ilustración de columna metálica de alumbrado con dos brazos opuestos y dos luminarias" width="480" height="520" loading="lazy" decoding="async">
+                            <h4>Columna de brazo doble</h4>
+                        </article>
+                        <article class="column-armature-card">
+                            <img src="assets/img/columnas/columna-brazo-triple.svg" alt="Ilustración de columna metálica de alumbrado con tres brazos y tres luminarias" width="480" height="520" loading="lazy" decoding="async">
+                            <h4>Columna de brazo triple</h4>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
