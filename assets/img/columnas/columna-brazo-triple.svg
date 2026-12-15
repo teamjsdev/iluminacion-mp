@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-labelledby="title desc">
-<title id="title">Columna de alumbrado con tres brazos</title>
-<desc id="desc">Columna metálica con tres brazos tubulares de igual longitud unidos en un mismo cabezal. Dos brazos se abren hacia los laterales y el tercero se orienta perpendicularmente a ellos, con una luminaria en cada extremo.</desc>
+<title id="title">Columna de alumbrado con tres brazos en el plano horizontal</title>
+<desc id="desc">Columna vertical con tres brazos de igual longitud distribuidos en el plano horizontal XZ: dos se proyectan hacia los lados y el tercero hacia el observador. La perspectiva muestra el escorzo del brazo delantero.</desc>
 <defs>
  <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#647482"/><stop offset=".48" stop-color="#d5dde2"/><stop offset="1" stop-color="#71818d"/></linearGradient>
  <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5dde2"/><stop offset=".45" stop-color="#8b9aa4"/><stop offset="1" stop-color="#536574"/></linearGradient>
@@ -11,29 +11,25 @@
 <path d="M210 474 H270 L276 489 H204 Z" fill="#647582"/>
 <path d="M221 145 H259" stroke="#edf1f3" stroke-width="3" opacity=".8"/>
 <g stroke-linecap="round" stroke-linejoin="round">
- <!-- Brazo lateral izquierdo -->
- <g transform="translate(240 132) rotate(210)">
-  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
-  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
-  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
-  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ <!-- Dos brazos posteriores en el plano XZ -->
+ <path d="M240 132 L150 80" fill="none" stroke="#536574" stroke-width="15"/>
+ <path d="M240 130 L150 78" fill="none" stroke="url(#arm)" stroke-width="8"/>
+ <g transform="translate(104 53) rotate(30)">
+  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
  </g>
- <!-- Brazo lateral derecho -->
- <g transform="translate(240 132) rotate(330)">
-  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
-  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
-  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
-  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ <path d="M240 132 L330 80" fill="none" stroke="#536574" stroke-width="15"/>
+ <path d="M240 130 L330 78" fill="none" stroke="url(#arm)" stroke-width="8"/>
+ <g transform="translate(322 53) rotate(-30)">
+  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
  </g>
- <!-- Tercer brazo perpendicular al eje transversal, de la misma longitud que los laterales -->
- <g transform="translate(240 132) rotate(90)">
-  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
-  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
-  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
-  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ <!-- Tercer brazo hacia el observador: misma longitud espacial, acortada en la proyección -->
+ <path d="M240 132 L240 207" fill="none" stroke="#536574" stroke-width="15"/>
+ <path d="M238 132 L238 207" fill="none" stroke="url(#arm)" stroke-width="8"/>
+ <g transform="translate(240 202) rotate(90) scale(.72 .72)">
+  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
  </g>
 </g>
 <path d="M224 111 Q240 103 256 111 L256 145 Q240 154 224 145 Z" fill="#8797a1" stroke="#536574" stroke-width="2"/>
