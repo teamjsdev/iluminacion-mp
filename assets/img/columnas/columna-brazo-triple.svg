@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-labelledby="title desc">
-<title id="title">Columna de alumbrado con brazo triple</title>
-<desc id="desc">Ilustración esquemática de una columna metálica con tres brazos unidos en un único nudo central y tres luminarias.</desc>
+<title id="title">Columna de alumbrado con brazo triple en T</title>
+<desc id="desc">Columna metálica con tres luminarias: una orientada hacia atrás y dos hacia los costados, formando una T. Los tres brazos se unen a la misma altura en un único punto central.</desc>
 <defs>
  <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#647482"/><stop offset=".48" stop-color="#d5dde2"/><stop offset="1" stop-color="#71818d"/></linearGradient>
  <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34495a"/><stop offset="1" stop-color="#172b3c"/></linearGradient>
@@ -9,19 +9,30 @@
 <path d="M214 474 L226 105 Q240 94 254 105 L266 474 Z" fill="url(#pole)" stroke="#536574" stroke-width="2"/>
 <path d="M210 474 H270 L276 489 H204 Z" fill="#647582"/>
 <path d="M221 145 H259" stroke="#edf1f3" stroke-width="3" opacity=".8"/>
-<!-- Los tres brazos parten del mismo nudo: (240,128). -->
+<!-- Disposición en T: dos brazos laterales y uno hacia el fondo, todos al mismo nivel. -->
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
- <path d="M240 128 Q205 99 166 84 L105 84" stroke="#687985" stroke-width="13"/>
- <path d="M240 128 Q205 99 166 84 L105 84" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
- <path d="M240 128 Q275 99 314 84 L375 84" stroke="#687985" stroke-width="13"/>
- <path d="M240 128 Q275 99 314 84 L375 84" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
- <path d="M240 128 Q240 91 240 48 L300 48" stroke="#687985" stroke-width="13"/>
- <path d="M240 128 Q240 91 240 48 L300 48" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
+ <path d="M240 132 H105" stroke="#687985" stroke-width="13"/>
+ <path d="M240 132 H105" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
+ <path d="M240 132 H375" stroke="#687985" stroke-width="13"/>
+ <path d="M240 132 H375" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
+ <path d="M240 132 V43" stroke="#687985" stroke-width="13"/>
+ <path d="M240 132 V43" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
 </g>
-<!-- Unión visible que reúne físicamente los tres brazos en el mismo punto. -->
-<circle cx="240" cy="128" r="10" fill="#687985" stroke="#d5dde2" stroke-width="4"/>
-<g transform="translate(17 72)"><path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/><path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/></g>
-<g transform="translate(375 72)"><path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/><path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/></g>
-<g transform="translate(295 36)"><path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/><path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/></g>
+<!-- Nudo común visible: los tres brazos nacen exactamente en el mismo punto. -->
+<circle cx="240" cy="132" r="11" fill="#687985" stroke="#d5dde2" stroke-width="4"/>
+<!-- Luminarias laterales -->
+<g transform="translate(17 120)">
+ <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
+ <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(375 120)">
+ <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
+ <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- Luminaria del brazo que se proyecta hacia atrás -->
+<g transform="translate(228 2) rotate(90 44 12)">
+ <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
+ <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
+</g>
 <path d="M190 475 H290" stroke="#526575" stroke-width="3" stroke-linecap="round"/>
 </svg>
