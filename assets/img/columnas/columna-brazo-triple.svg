@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-labelledby="title desc">
-<title id="title">Columna de alumbrado con tres brazos en el plano horizontal</title>
-<desc id="desc">Columna vertical con tres brazos de igual longitud distribuidos en el plano horizontal XZ: dos se proyectan hacia los lados y el tercero hacia el observador. La perspectiva muestra el escorzo del brazo delantero.</desc>
+<title id="title">Columna de alumbrado con brazo triple frontal a la misma altura</title>
+<desc id="desc">Ilustración esquemática de una columna metálica gris con 3 brazos a la misma altura y el tercero apuntando hacia adelante.</desc>
 <defs>
- <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#647482"/><stop offset=".48" stop-color="#d5dde2"/><stop offset="1" stop-color="#71818d"/></linearGradient>
- <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5dde2"/><stop offset=".45" stop-color="#8b9aa4"/><stop offset="1" stop-color="#536574"/></linearGradient>
- <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34495a"/><stop offset="1" stop-color="#172b3c"/></linearGradient>
+ <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#647482" /><stop offset=".48" stop-color="#d5dde2" /><stop offset="1" stop-color="#71818d" /></linearGradient>
+ <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34495a" /><stop offset="1" stop-color="#172b3c" /></linearGradient>
 </defs>
-<ellipse cx="240" cy="482" rx="106" ry="11" fill="#dfe5e9"/>
-<path d="M214 474 L226 105 Q240 94 254 105 L266 474 Z" fill="url(#pole)" stroke="#536574" stroke-width="2"/>
-<path d="M210 474 H270 L276 489 H204 Z" fill="#647582"/>
-<path d="M221 145 H259" stroke="#edf1f3" stroke-width="3" opacity=".8"/>
-<g stroke-linecap="round" stroke-linejoin="round">
- <!-- Dos brazos posteriores en el plano XZ -->
- <path d="M240 132 L150 80" fill="none" stroke="#536574" stroke-width="15"/>
- <path d="M240 130 L150 78" fill="none" stroke="url(#arm)" stroke-width="8"/>
- <g transform="translate(104 53) rotate(30)">
-  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
- </g>
- <path d="M240 132 L330 80" fill="none" stroke="#536574" stroke-width="15"/>
- <path d="M240 130 L330 78" fill="none" stroke="url(#arm)" stroke-width="8"/>
- <g transform="translate(322 53) rotate(-30)">
-  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
- </g>
- <!-- Tercer brazo hacia el observador: misma longitud espacial, acortada en la proyección -->
- <path d="M240 132 L240 207" fill="none" stroke="#536574" stroke-width="15"/>
- <path d="M238 132 L238 207" fill="none" stroke="url(#arm)" stroke-width="8"/>
- <g transform="translate(240 202) rotate(90) scale(.72 .72)">
-  <path d="M0 -11 H76 Q86 -11 90 -3 L95 12 H6 Q-2 12 -2 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
-  <path d="M10 12 H82" fill="none" stroke="#f2b544" stroke-width="5"/>
- </g>
+<ellipse cx="240" cy="480" rx="105" ry="12" fill="#dfe5e9" />
+<path d="M214 474 L226 105 Q240 94 254 105 L266 474 Z" fill="url(#pole)" stroke="#536574" stroke-width="2" />
+<path d="M210 474 H270 L276 489 H204 Z" fill="#647582" />
+<path d="M221 145 H259" stroke="#edf1f3" stroke-width="3" opacity=".8" />
+
+
+<path d="M240 128 Q240 96 270 87 L352 87" fill="none" stroke="#687985" stroke-width="13" stroke-linecap="round" />
+<path d="M240 128 Q240 96 270 87 L352 87" fill="none" stroke="#cbd4da" stroke-width="4" stroke-linecap="round" opacity=".8" />
+<g transform="translate(347 75)">
+  <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)" />
+  <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round" />
 </g>
-<path d="M224 111 Q240 103 256 111 L256 145 Q240 154 224 145 Z" fill="#8797a1" stroke="#536574" stroke-width="2"/>
-<circle cx="240" cy="132" r="15" fill="#687985" stroke="#d5dde2" stroke-width="5"/>
-<circle cx="240" cy="132" r="7" fill="#aebbc3"/>
-<path d="M190 475 H290" stroke="#526575" stroke-width="3" stroke-linecap="round"/>
+
+
+<path d="M240 128 Q240 96 210 87 L128 87" fill="none" stroke="#687985" stroke-width="13" stroke-linecap="round" />
+<path d="M240 128 Q240 96 210 87 L128 87" fill="none" stroke="#cbd4da" stroke-width="4" stroke-linecap="round" opacity=".8" />
+<g transform="translate(45 75)">
+  <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)" />
+  <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round" />
+</g>
+
+
+<ellipse cx="240" cy="128" rx="14" ry="5" fill="#536574" stroke="#34495a" stroke-width="1.5" />
+<path d="M240 128 Q240 96 240 87" fill="none" stroke="#536574" stroke-width="14" stroke-linecap="round" />
+<path d="M240 128 Q240 96 240 87" fill="none" stroke="#cbd4da" stroke-width="4" stroke-linecap="round" opacity=".8" />
+<g transform="translate(206 75)">
+  <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)" />
+  <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round" />
+</g>
+
+<path d="M190 475 H290" stroke="#526575" stroke-width="3" stroke-linecap="round" />
 </svg>
