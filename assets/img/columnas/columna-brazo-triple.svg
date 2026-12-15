@@ -1,46 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-labelledby="title desc">
-<title id="title">Columna de alumbrado con tres brazos y tres luminarias</title>
-<desc id="desc">Columna metálica con tres brazos que parten de una misma unión: dos se abren hacia arriba, uno hacia cada lado, y el tercero se proyecta hacia adelante y abajo. Disposición similar a una columna de tres luminarias vista desde abajo.</desc>
+<title id="title">Columna de alumbrado con tres brazos</title>
+<desc id="desc">Columna metálica con tres brazos tubulares unidos en un mismo cabezal. Dos brazos se proyectan hacia los laterales y el tercero hacia el frente, cada uno con una luminaria alineada con su brazo.</desc>
 <defs>
  <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#647482"/><stop offset=".48" stop-color="#d5dde2"/><stop offset="1" stop-color="#71818d"/></linearGradient>
+ <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5dde2"/><stop offset=".45" stop-color="#8b9aa4"/><stop offset="1" stop-color="#536574"/></linearGradient>
  <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34495a"/><stop offset="1" stop-color="#172b3c"/></linearGradient>
 </defs>
-<ellipse cx="240" cy="480" rx="105" ry="12" fill="#dfe5e9"/>
-<!-- Fuste de la columna -->
+
+<ellipse cx="240" cy="482" rx="106" ry="11" fill="#dfe5e9"/>
+<!-- Poste -->
 <path d="M214 474 L226 105 Q240 94 254 105 L266 474 Z" fill="url(#pole)" stroke="#536574" stroke-width="2"/>
 <path d="M210 474 H270 L276 489 H204 Z" fill="#647582"/>
 <path d="M221 145 H259" stroke="#edf1f3" stroke-width="3" opacity=".8"/>
 
-<!-- Tres brazos radiales: izquierda, derecha y hacia el observador. -->
-<g fill="none" stroke-linecap="round" stroke-linejoin="round">
- <path d="M240 132 L157 83" stroke="#687985" stroke-width="13"/>
- <path d="M240 132 L157 83" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
- <path d="M240 132 L351 31" stroke="#687985" stroke-width="13"/>
- <path d="M240 132 L351 31" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
- <path d="M240 132 L273 211" stroke="#687985" stroke-width="13"/>
- <path d="M240 132 L273 211" stroke="#cbd4da" stroke-width="4" opacity=".8"/>
+<!-- Brazos tubulares: cada luminaria continúa la dirección de su propio brazo. -->
+<g stroke-linecap="round" stroke-linejoin="round">
+ <g transform="translate(240 132) rotate(205)">
+  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
+  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
+  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
+  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ </g>
+
+ <g transform="translate(240 132) rotate(320)">
+  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
+  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
+  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
+  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ </g>
+
+ <g transform="translate(240 132) rotate(75)">
+  <path d="M0 0 H105" fill="none" stroke="#536574" stroke-width="15"/>
+  <path d="M0 -2 H105" fill="none" stroke="url(#arm)" stroke-width="8"/>
+  <path d="M99 0 H111" fill="none" stroke="#536574" stroke-width="12"/>
+  <path d="M105 -11 H180 Q190 -11 194 -3 L199 12 H111 Q103 12 103 4 Z" fill="url(#lamp)" stroke="#263b4b" stroke-width="1.5"/>
+  <path d="M116 12 H187" fill="none" stroke="#f2b544" stroke-width="5"/>
+ </g>
 </g>
 
-<!-- Nudo central común -->
-<circle cx="240" cy="132" r="12" fill="#687985" stroke="#d5dde2" stroke-width="4"/>
-
-<!-- Luminaria izquierda -->
-<g transform="translate(112 54) rotate(17 44 12)">
- <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
- <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
-</g>
-
-<!-- Luminaria derecha -->
-<g transform="translate(324 13) rotate(-35 44 12)">
- <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
- <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
-</g>
-
-<!-- Luminaria del brazo que apunta hacia el observador; escorzada por perspectiva. -->
-<g transform="translate(250 188) rotate(78 44 12) scale(.88 .88)">
- <path d="M0 0 H68 Q79 0 82 9 L88 24 H8 Q0 24 0 16 Z" fill="url(#lamp)"/>
- <path d="M12 24 H78" stroke="#f2b544" stroke-width="5" stroke-linecap="round"/>
-</g>
+<!-- Cabezal común por delante de los tres brazos -->
+<path d="M224 111 Q240 103 256 111 L256 145 Q240 154 224 145 Z" fill="#8797a1" stroke="#536574" stroke-width="2"/>
+<circle cx="240" cy="132" r="15" fill="#687985" stroke="#d5dde2" stroke-width="5"/>
+<circle cx="240" cy="132" r="7" fill="#aebbc3"/>
 
 <path d="M190 475 H290" stroke="#526575" stroke-width="3" stroke-linecap="round"/>
 </svg>
